@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+.vite
+.cache
+coverage
+public
+*.lock
+.env
+.DS_Store
+.idea
+.vscode
+yarn-error.log
+**/*.min.*

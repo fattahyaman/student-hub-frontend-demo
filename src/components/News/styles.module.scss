@@ -1,0 +1,17 @@
+.newsCard {
+  border: 2px solid #e6e6e6;
+  border-left: 4px solid #002d54;
+  border-radius: 20px;
+  background: #ffffff;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow:
+      0 6px 16px rgba(0, 45, 84, 0.25),
+      0 12px 32px rgba(0, 45, 84, 0.15),
+      0 20px 40px rgba(0, 45, 84, 0.08);
+  }
+}

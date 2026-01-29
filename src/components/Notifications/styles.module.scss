@@ -1,0 +1,92 @@
+.tickerViewport {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.tickerTrack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: tickerMove 25s linear infinite;
+}
+
+@keyframes tickerMove {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+.tickerViewport:hover .tickerTrack {
+  animation-play-state: paused;
+}
+
+.deadlineCard {
+  border-radius: 16px;
+  border: 1px solid #e6e6e6;
+  border-left: 6px solid #cbd5e1;
+  background: #fff;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.success {
+  border-left-color: #16a34a;
+}
+.warning {
+  border-left-color: #f59e0b;
+}
+.danger {
+  border-left-color: #dc2626;
+}
+.expired {
+  border-left-color: #64748b;
+  opacity: 0.9;
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.uni {
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+.daysLeft {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.program {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.dateRow {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dueDate {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0f172a;
+}

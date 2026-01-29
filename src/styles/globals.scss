@@ -1,0 +1,62 @@
+/* ===== Theme variables ===== */
+:root {
+  --bg: #ffffff;
+
+  --gradient-bg: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+  --primary: #002d54;
+  --primary-dark: #001f3b;
+
+  --current-bg: var(--bg);
+}
+
+/* ===== Global reusable styles ===== */
+.btn-primary-custom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.btn-primary-custom:active {
+  transform: translateY(0);
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-weight: 600;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--primary);
+  border-radius: 999px;
+}
+
+.fs-08 {
+  font-size: 0.8rem;
+}
